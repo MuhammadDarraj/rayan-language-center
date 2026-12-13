@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#dce9e6"/>
+  <rect x="60" y="50" width="780" height="430" rx="16" fill="#f8faf8"/>
+  <rect x="100" y="90" width="700" height="350" rx="10" fill="#fff"/>
+  <g fill="#103b50" font-family="Tahoma,Arial" font-weight="700">
+    <text x="450" y="180" text-anchor="middle" font-size="55">Hello!</text>
+    <text x="450" y="260" text-anchor="middle" font-size="32">Welcome to class</text>
+  </g>
+  <g fill="none" stroke="#36aaa1" stroke-width="10" stroke-linecap="round">
+    <path d="M200 330c55-60 110-60 165 0"/>
+    <path d="M535 330c55-60 110-60 165 0"/>
+  </g>
+  <rect x="0" y="480" width="900" height="220" fill="#b9d1cc"/>
+  <g>
+    <circle cx="450" cy="480" r="70" fill="#d9ad8c"/>
+    <path d="M380 480c0-95 140-95 140 0-25-30-115-30-140 0z" fill="#26383a"/>
+    <path d="M330 565c0-70 240-70 240 0v135H330z" fill="#103b50"/>
+  </g>
+  <g>
+    <circle cx="150" cy="560" r="48" fill="#b87556"/>
+    <path d="M105 560c0-60 90-60 90 0-15-25-75-25-90 0z" fill="#092e40"/>
+    <path d="M85 620c0-48 130-48 130 0v80H85z" fill="#36aaa1"/>
+  </g>
+  <g>
+    <circle cx="750" cy="560" r="48" fill="#dfb18c"/>
+    <path d="M705 560c0-60 90-60 90 0-15-25-75-25-90 0z" fill="#5b3a2b"/>
+    <path d="M685 620c0-48 130-48 130 0v80H685z" fill="#d9a441"/>
+  </g>
+</svg>
